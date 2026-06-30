@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:#0d1b2a;
+    color:white;
+}
+
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:250px;
+    background:#08121f;
+    padding:20px;
+    height:100vh;
+}
+
+.sidebar h2{
+    margin-bottom:10px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    padding:8px 0;
+    color:#aaa;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    color:white;
+}
+
+
+/* Main */
+
+.main{
+    flex:1;
+    padding:30px;
+}
+
+
+/* Header */
+
+.header{
+    background:linear-gradient(to right,#1b263b,#415a77);
+    padding:30px;
+    border-radius:10px;
+}
+
+.play{
+    background:#1db954;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    margin-top:10px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.follow{
+    background:transparent;
+    border:1px solid white;
+    padding:10px 20px;
+    color:white;
+    border-radius:20px;
+    margin-left:10px;
+}
+
+
+/* Albums */
+
+.albums{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    width:150px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card p{
+    text-align:center;
+}
+
+
+/* Artists */
+
+.artists{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+}
+
+.artist{
+    text-align:center;
+}
+
+.artist img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+}

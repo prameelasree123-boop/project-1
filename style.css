@@ -1,0 +1,258 @@
+body{
+            margin:0px;
+        }
+      
+        ul{
+            
+            margin: 0px;
+            padding: 0px;
+        }
+
+        /* headewr */
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 50px;
+          
+        }
+        img#logo-image{
+            height: 100px;
+      
+        }
+        .links-box ul{
+            display: flex;
+            list-style-type: none;
+            gap: 30px;
+        }
+        .links-box ul il a{
+            text-decoration: none;
+            color: black;
+        }
+        .links-box ul li a:hover{
+        color: blueviolet;
+        text-decoration: underline;
+        }
+        @media (max-width:768px){
+            header{
+                flex-wrap:wrap;
+                justify-content: center;
+                align-items: center;
+                padding: 0px 15px;
+            }
+            .links-box ul{
+                margin-bottom: 20px;
+            }
+        }
+        /*hero section*/
+        #hero{
+           /* background-color: dodgerblue;*/
+           background-image: url(maya.6.jpg);
+           background-size: cover;
+           background-position: center;
+           color: rgb(252, 253, 253);
+           padding: 100px 50px;
+           text-align: center;
+        }
+        h1.sec-title{
+            text-align: center;
+        }
+            /* Container */
+.cta-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-self: center;
+}
+
+/* Base Button Style */
+.btn {
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  letter-spacing: 0.5px;
+}
+
+/* Consultation Button (Primary) */
+.btn-primary {
+  background-color: #1E1E1E;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  background-color: #C6A75E;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(198, 167, 94, 0.4);
+}
+
+/* Portfolio Button (Outline) */
+.btn-outline {
+  background-color: transparent;
+  color: #1E1E1E;
+  border: 2px solid #1E1E1E;
+}
+
+.btn-outline:hover {
+  background-color: #1E1E1E;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: Smooth Press Effect */
+.btn:active {
+  transform: translateY(0px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+ 
+            @media (max-width:768px){
+                #hero{
+                    padding: 50px 15px;
+                    text-align: center;
+                 }
+                }
+                /*about section*/
+                
+            #about-box{
+                display: flex;
+                padding: 0px 50px;
+                gap: 30px;
+            }
+            #about-text-box{
+                width: 100%;
+            }
+            #about-image-box{
+                width: 100%;
+            }
+            img#about-image{
+                width: 100%;
+            }
+             @media(max-width:768px){
+                #about-box{
+                padding: 0px 15px;
+                flex-wrap:wrap;
+                }
+                #about-text-box:
+                #about-image-box:
+                width: 100%;
+                #about-text-box{
+                    text-align: justify;
+                }
+            }
+                /*service section*/
+                #services-box{
+            padding: 0px 50px;
+            display: flex;
+            gap: 40px;
+        }
+        .service-box{
+            width: 33.33%;
+        }
+        img.service-image{
+            width: 100%;
+        }
+        @media (max-width:768px){
+            #services-box{
+                padding: 0px 15px;
+                flex-wrap: wrap;
+            }
+            .service-box{
+                width: 100%;
+            }
+        } 
+
+        /* products section */
+#products-box{
+    padding: 0px 50px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    width: 260px;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    transition: 0.4s ease;
+    position: relative;
+  }
+  
+  .card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+  }
+  
+  .card-content {
+    padding: 22px;
+  }
+  
+  .category {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #c8a96a;
+    margin-bottom: 10px;
+  }
+  
+  .title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2c2c2c;
+  }
+  
+  .description {
+    font-size: 14px;
+    color: #6e6e6e;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .price {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c2c2c;
+  }
+  
+  .btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 25px;
+    background: #2c2c2c;
+    color: #ffffff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background: #c8a96a;
+  }
+            
+        
+            
+        

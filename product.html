@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <html>
+    <head></head>
+    <link rel="stylesheet" href="style.css">
+    <body>
+        <header>
+            <div clas="logo-box">
+                <img src="home.jpg" alt="" id="logo-image">
+            </div>
+            <div class="links-box">
+                <ul>
+                    <li><a href="div.html">home</a></li>
+                    <li><a href="about.html">about</a></li>
+                    <li><a href="service.html">services</a></li>
+                    <li><a href="product.html">products</a></li>
+                     <li><a href="contact.html">contact</a></li>
+                </ul>
+            </div>
+        </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interior Design Product Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f5f3ef;
+      color:#333;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    /* Header */
+    header{
+      background:#ffffff;
+      padding:20px 0;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:#6b4f3b;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:#444;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#b58a60;
+    }
+
+    /* Hero Section */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+      padding:60px 0;
+    }
+
+    .hero img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .hero-content h1{
+      font-size:48px;
+      margin-bottom:20px;
+      color:#4a3424;
+    }
+
+    .hero-content p{
+      font-size:18px;
+      line-height:1.7;
+      margin-bottom:25px;
+      color:#666;
+    }
+
+    .price{
+      font-size:32px;
+      color:#b58a60;
+      margin-bottom:25px;
+      font-weight:bold;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#6b4f3b;
+      color:#fff;
+      padding:14px 30px;
+      border-radius:8px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#b58a60;
+    }
+
+    /* Features */
+    .features{
+      padding:60px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:36px;
+      color:#4a3424;
+    }
+
+    .feature-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .feature-card{
+      background:#fff;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .feature-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .feature-card h3{
+      margin:15px 0;
+      color:#6b4f3b;
+    }
+
+    .feature-card p{
+      color:#666;
+      line-height:1.6;
+    }
+
+    /* Gallery */
+    .gallery{
+      padding:60px 0;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .gallery-grid img{
+      width:100%;
+      border-radius:15px;
+      height:250px;
+      object-fit:cover;
+      transition:0.3s;
+    }
+
+    .gallery-grid img:hover{
+      transform:scale(1.03);
+    }
+
+    /* Footer */
+    footer{
+      background:#4a3424;
+      color:#fff;
+      text-align:center;
+      padding:25px 0;
+      margin-top:50px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .hero{
+        grid-template-columns:1fr;
+      }
+
+      .hero-content h1{
+        font-size:36px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">InteriorLux</div>
+
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Product Section -->
+  <section class="hero container">
+
+    <div>
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="Luxury Sofa">
+    </div>
+
+    <div class="hero-content">
+      <h1>Modern Luxury Sofa</h1>
+
+      <p>
+        Upgrade your living space with our premium modern sofa designed
+        for elegance, comfort, and style. Perfect for contemporary
+        interior decoration.
+      </p>
+
+      <div class="price">$799</div>
+
+      <a href="#" class="btn">Add to Cart</a>
+    </div>
+
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+
+      <h2 class="section-title">Why Choose This Product?</h2>
+
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <h3>Premium Material</h3>
+          <p>
+            Crafted with high-quality fabric and durable wood frame.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Elegant Design</h3>
+          <p>
+            Modern aesthetics suitable for luxury interiors and homes.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Comfort Seating</h3>
+          <p>
+            Soft cushions and ergonomic design for everyday relaxation.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="container">
+
+      <h2 class="section-title">Product Gallery</h2>
+
+      <div class="gallery-grid">
+
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?q=80&w=1200&auto=format&fit=crop" alt="Interior">
+
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop" alt="Living Room">
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="Sofa">
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 InteriorLux. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

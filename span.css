@@ -1,0 +1,30 @@
+#search{
+    background-color: rgb(225, 225, 236);
+}
+span{
+    color:brown;
+}
+h1#search{
+}
+h1.social{
+    color: indigo;
+    background-color: bisque;
+    font-size: 20px;
+}
+p#fbpara{
+    background-color: brown;
+    font: size 24px;
+}
+span .gnu{
+    font-size: 24px;
+    background-color: brown;
+
+}
+span .free{
+    font-size: 24px;
+    background-color: brown;
+    color: blueviolet;
+}
+p{
+    font-size: 30px;
+}
